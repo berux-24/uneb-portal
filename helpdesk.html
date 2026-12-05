@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk- UNEB UACE 2026 Candidate support portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>UNEB UACE 2026 Help Desk</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="helpdesk.html">Help Desk</a></li>
+                <li><a href="rules.html">Exam Rules</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contact the Help Desk</h2>
+            <p>If you have any questions or need assistance regarding the UNEB UACE 2026 examinations, please reach out to our Help Desk team. You can contact us via email or visit our office during working hours.</p>
+
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="e.g., John Smith" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="e.g., john.smith@example.com" required><br><br>
+
+                <label for="phone">Telephone number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. 0701234567"><br><br>
+
+                <!--pattern explanation:the input should follow the format U followed by 4 digits centre number and then / and 3 digits candidate number e.g. U0001/501-->
+                <label for="indexno">UACE Index Number(format: U0001/501):</label>
+                <input type="text" id="indexno" name="indexno" placeholder="e.g., U0001/501" required><br><br>
+
+                <label for="district">District:</label>
+                <select id="district" name="district" required>
+                    <option value="">Select your district</option>
+                    <option value="kampala">Kampala</option>
+                    <option value="wakiso">Wakiso</option>
+                    <option value="mbale">Mbale</option>
+                    <option value="jinja">Jinja</option>
+                    <option value="gulu">Gulu</option>
+                </select><br><br>
+
+                <label>Person asking:</label>
+                <div class="inline-group">
+                    <input type="radio" id="candidate" name="person" value="candidate" required>
+                    <label for="candidate">Candidate</label>
+
+                    <input type="radio" id="parent" name="person" value="parent">
+                    <label for="parent">Parent</label>      
+
+                    <input type="radio" id="school" name="person" value="school">
+                    <label for="school">school</label>
+                </div>
+
+                <label>Topic of enquiry:</label>
+                <div class="inline-group">
+                    <input type="radio" id="examcenter" name="topic" value="examcenter" required>
+                    <label for="examcenter">Exam Center Information</label>
+
+                    <input type="radio" id="timetable" name="topic" value="timetable">
+                    <label for="timetable">Timetable</label>      
+
+                    <input type="radio" id="rules" name="topic" value="rules">
+                    <label for="rules">Exam Rules Clarification</label>
+                </div>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" cols="40" required></textarea><br><br>
+
+                <button type="submit" value="Submit">
+                    submit
+                </button><br><br>
+                <a href="https://uneb.ac.ug"target="_blank">UNEB SITE</a>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact details: Email: helpdesk@uneb.org | Phone: +256 41 234 567</p>
+        <p>Physical address: UNEB Headquarters, Kampala, Uganda</p>
+        <p>&copy; 2026 UNEB. All rights reserved.</p>
+    </footer>
+
+    
+</body>
+</html>
